@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./home/home.module.css";
 import Navigation from "./components/Navigation";
 import Title from "./components/Title";
@@ -37,6 +38,13 @@ export default function Home() {
 
           <Alert />
           <Title />
+          <Image
+            src="/next.svg"
+            alt="Next.js Logo"
+            width={180}
+            height={38}
+            priority
+          />
           <h1 className={styles.title}>Sally&apos;s Next.js Portfolio</h1>
           <p className={styles.description}>
             Welcome to my Next.js application! I built this site to practice
