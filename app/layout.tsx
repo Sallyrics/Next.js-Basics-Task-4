@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "@/styles/globals.css";
 import { ThemeProvider } from "./context/ThemeContext";
 
@@ -26,6 +27,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider>{children}</ThemeProvider>
+        <Script id="analytics-placeholder" strategy="afterInteractive">
+          {`console.log("Analytics placeholder script loaded!");`}
+        </Script>
       </body>
     </html>
   );
